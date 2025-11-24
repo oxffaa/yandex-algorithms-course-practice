@@ -30,3 +30,13 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Файлы macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Кеши и временные файлы macOS
+.Spotlight-V100
+.Trashes
+.VolumeIcon.icns
